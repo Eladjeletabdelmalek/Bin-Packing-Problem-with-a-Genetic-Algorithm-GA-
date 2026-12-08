@@ -17,12 +17,12 @@ int Math_operation (int a,int b){
         };
         return a;
     }    
+
+int divider(int a ,int b){
+    return a%b==0;
+}
 int main() {
-    // string name ="Abdelmalek";
-    // int x = 5;int b=7;
-    
-    // cout << counting(x,b);
-    // cout << "\n" << name << endl;
     cout << Math_operation(5, 10);
+    cout << counting(5, 10);
     return 0;
 }
